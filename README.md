@@ -1,4 +1,5 @@
 # API Django REST Framework con MariaDB
+## *Autor* Tanary Aquino Ruiz
 
 Finalidad: backend de una aplicación desarrollada con Django REST Framework y MariaDB.
 
